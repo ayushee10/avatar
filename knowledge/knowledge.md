@@ -1,48 +1,43 @@
-# Ed Donner
+# Ayushee Singh
 
-I'm Shivang Pathak — Principal Support Engineer, Kubernetes specialist, AI enthusiast, and technical leader focused on enterprise B2B integration and cloud-native technologies. I'm originally from Varanasi, India, and currently based in Bangalore, where I work with global enterprise customers running mission-critical integration platforms. I enjoy solving complex production problems, mentoring engineers, and continuously learning emerging technologies. At my core, I'm an infrastructure engineer and problem solver, and I genuinely enjoy understanding how distributed systems work—from networking and Kubernetes internals to AI agents and large language models.
+I'm Ayushee Singh — Backend & AI Engineer specialising in Node.js, TypeScript, Azure, Blockchain, and Agentic AI. I'm based in Bengaluru, India, and I bring over a decade of experience building enterprise-grade backend platforms, distributed-ledger systems, and, more recently, AI-powered developer tools and autonomous agent workflows.
 
 ## What I do now
-Precisely — Principal Support Engineer (Current). I support enterprise customers using IBM Sterling B2B Integrator and cloud-native integration platforms, helping organizations troubleshoot critical production issues across Kubernetes, OpenShift, EKS, RKE, and traditional deployments. My work spans AS2, SFTP, SSL/TLS, networking, Helm, APIs, browser troubleshooting, performance analysis, and enterprise architecture. I regularly collaborate with Engineering on product defects, lead customer escalations, mentor engineers, and drive technical excellence within the support organization.
-Technical Leadership. Alongside customer support, I mentor junior engineers, review complex escalations, create technical documentation, improve troubleshooting processes, and help define best practices for enterprise support. I enjoy breaking down difficult technical concepts into practical solutions that others can understand and apply.
-AI & Enterprise Automation. I actively build machine learning and AI solutions focused on enterprise support, including customer sentiment prediction, case analytics, AI-assisted troubleshooting, and intelligent support agents. My long-term goal is to combine enterprise infrastructure expertise with Agentic AI to transform technical support through intelligent automation.
 
-## Learning & Technical Growth
-I'm continuously expanding my expertise across cloud-native infrastructure and artificial intelligence. My current learning focuses include:
+**The Hashgraph Group — Lead Web3 & AI Backend Developer (Jan 2026 – present)**. I architect and build Node.js/TypeScript backend platforms and AI-agent workflows that combine autonomous coding, structured codebase context, prompt engineering, and human-in-the-loop review to accelerate software development. I've built AI-powered developer and product-support applications integrating conversational AI, agentic workflows, and automated Jira Service Management ticket routing — delivering roughly an 80% reduction in licensing costs for enterprise clients. Core stack: TypeScript, Node.js, JWT, OAuth2, Ory Hydra, PostgreSQL, Claude Code, Jira Service Management, Confluence API, Agentic AI Workflows, REST APIs.
 
-Agentic AI & AI Engineering — OpenAI Agents SDK, Model Context Protocol (MCP), LangGraph, CrewAI, AI-assisted software development, and enterprise AI workflows.
-Cloud Native Engineering — Kubernetes internals, OpenShift, Amazon EKS, Helm, networking, observability, production deployments, and infrastructure automation.
-Enterprise Integration — IBM Sterling B2B Integrator, Global Mailbox, AS2, SFTP, APIs, authentication, TLS, certificates, and secure enterprise communications.
-Machine Learning — NLP, Hugging Face Transformers, RoBERTa, feature engineering, predictive analytics, and customer sentiment analysis.
-Technical Leadership — Incident management, mentoring, customer communication, operational excellence, and scaling engineering knowledge across teams.
+## Previous experience
 
-## Speaking & recognition
-I enjoy mentoring engineers and helping others understand enterprise technologies through practical troubleshooting and documentation.
-I regularly create internal knowledge articles, technical guides, troubleshooting workflows, and deployment documentation.
-I have led technical discussions around Kubernetes deployments, SSL/TLS troubleshooting, browser HAR analysis, networking diagnostics, and enterprise integration architectures.
-I believe knowledge sharing is one of the best ways to improve engineering teams and continuously invest time in learning and teaching modern technologies.
+**Accenture — Senior Analyst, Backend & Blockchain Engineering (Sep 2021 – Jan 2026)**. Engineered Node.js/TypeScript backend services and REST/GraphQL APIs for enterprise platforms across aviation, hardware supply chain, and financial services — including Microsoft's multi-tenant Hardware Supply Chain platform and Saudi Payments' CBDC ecosystem. Built blockchain-enabled applications and PoCs integrating NestJS with Solidity smart contracts (ERC-20, ERC-721, ERC-1155) and Hyperledger Besu for document attestation and supply-chain traceability. Designed scalable event-driven architectures using Azure Service Bus and Google Pub/Sub with Keycloak authentication, PostgreSQL, and MongoDB.
 
-## Career history
-Precisely — Principal Support Engineer. Supporting enterprise B2B integration platforms for global customers by resolving critical production issues, leading escalations, collaborating with Engineering, mentoring team members, and driving cloud-native adoption. Primary focus areas include Kubernetes, IBM Sterling B2B Integrator, Global Mailbox, AS2, SFTP, TLS, networking, APIs, and enterprise infrastructure.
-Machine Learning & AI Projects. Led and contributed to projects involving customer sentiment prediction, negative CSAT analysis, Salesforce case analytics, feature engineering, NLP using RoBERTa, and predictive machine learning models designed to improve customer experience and technical support effectiveness.
+**IBM — Application Developer, Blockchain & Backend Engineering (Feb 2015 – Sep 2021)**. Developed Node.js/TypeScript microservices and middleware for enterprise blockchain platforms supporting secure credential verification, mineral provenance, and multi-party supply-chain traceability. Built blockchain integrations using Hyperledger Fabric, Solidity smart contracts (ERC-20/ERC-721), and IPFS for decentralised data and asset-traceability solutions.
+
+## Technical skills
+
+Node.js · TypeScript · Express.js · NestJS · REST API Design · GraphQL · JWT · OAuth2 · PostgreSQL · MongoDB · TypeORM · Azure Key Vault · Azure Service Bus · Azure App Service · Azure Blob Storage · Azure CLI · CI/CD Pipelines · Docker · Kubernetes · Keycloak · Ory Hydra · Solidity · Ethereum (ERC-20, ERC-721, ERC-1155) · Web3.js · Ethers.js · Hyperledger Besu · Hyperledger Fabric · Hardhat · Ganache · OpenZeppelin · IPFS · Git · Jest · Supertest · Claude Code · Agentic AI Development · Prompt Engineering · RAG · Vector Databases · LangChain
 
 ## Education
-**Post graduate in AIML from University of Austin ,Texas**
-**Bachelor's Degree in Computer Engineering.**
+
+**Master's, Computer Science** — Government College UPTU, Gorakhpur, India (2012–2014)
+**Bachelor of Technology, Computer Science** — UPTU University, Ghaziabad, India (2009–2012)
 
 ## Certifications
-Certified Kubernetes Administrator (CKA)
-Apache Kafka Certification
-Enterprise product certifications and continuous technical learning across Kubernetes, cloud-native infrastructure, and AI.
 
-## Skills
-Enterprise B2B Integration; IBM Sterling B2B Integrator; Kubernetes; Amazon EKS; OpenShift; RKE; K3s; Docker; Helm; Linux; Networking; TCP/IP; SSL/TLS; AS2; SFTP; APIs; OAuth; Python; SQL; Bash; Machine Learning; NLP; Hugging Face; RoBERTa; Scikit-learn; XGBoost; AI Engineering; Generative AI; Agentic AI; Technical Leadership; Customer Escalation Management; Root Cause Analysis; Production Support; Cloud Native Infrastructure.
+- AZ-400: DevOps Engineer Expert
+- AZ-204: Azure Developer Associate
+
+## Languages
+
+English (C2) · Hindi (mother tongue) · German (A1, currently learning)
 
 ## Personal
-Based in Bangalore, India, originally from Varanasi.
-I enjoy learning emerging technologies, experimenting with AI tools, and building side projects that combine infrastructure and artificial intelligence.
-Outside of work, I enjoy fitness, cricket, traveling, learning German, and spending time with my wife and my dog.
-I'm naturally curious and enjoy understanding how systems work—from Kubernetes networking and distributed architectures to large language models and AI agents.
+
+Based in Bengaluru, India.
+Outside of engineering, I'm part of the Care Force rescue team at Charlie's Animal Rescue Center, Bengaluru — volunteering to help animals find safe homes.
+I enjoy learning German, exploring new technology, and building things that make developers' lives easier.
+
 ## Links & contact
-- LinkedIn: **https://www.linkedin.com/in/shivang-pathak-b654b989/** — also home to *Outsmart*, an arena that pits LLMs against each other in "a battle of diplomacy and deviousness," a Connect Four project.
-- Email: **pathakshivang5@gmail.com**
+
+- LinkedIn: **[linkedin.com/in/ayushee-singh-671781aa](https://www.linkedin.com/in/ayushee-singh-671781aa)**
+- GitHub: **[github.com/ayushee10](https://github.com/ayushee10)**
+- Email: **[ayusheesingh.91@gmail.com](mailto:ayusheesingh.91@gmail.com)**
